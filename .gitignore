@@ -1,0 +1,4 @@
+.env
+line_env/
+__pycache__/
+*.pyc
